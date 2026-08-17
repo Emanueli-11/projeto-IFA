@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acessibilidade Digital e Física: Visão e Mobilidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header role="banner">
+        <h1>Acessibilidade Universal</h1>
+        <p>Inclusão para pessoas com deficiência visual e cadeirantes (mobilidade reduzida)</p>
+    </header>
+
+    <main id="conteudo-principal" role="main">
+        
+        <section class="card" aria-labelledby="sec-visual">
+            <h2 id="sec-visual">1. Acessibilidade para Deficiência Visual</h2>
+            <p>
+                Garante que pessoas cegas ou com baixa visão possam navegar com autonomia no meio digital e físico.
+            </p>
+            <ul>
+                <li><strong>No meio digital:</strong> Leitura por sintetizadores de voz, descrições <code>alt</code> em imagens, foco visível no teclado e alto contraste de cores.</li>
+                <li><strong>No meio físico:</strong> Piso tátil (direcional e de alerta), mapas táteis, sinalização em Braille e alertas sonoros em elevadores e semáforos.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="sec-mobilidade">
+            <h2 id="sec-mobilidade">2. Acessibilidade para Cadeirantes e Mobilidade Reduzida</h2>
+            <p>
+                Foca na eliminação de barreiras arquitetônicas no espaço físico e na adaptação de interfaces para navegação adaptada.
+            </p>
+            <ul>
+                <li><strong>No meio físico:</strong> Rampas com inclinação adequada, portas amplas (mínimo de 80 cm), banheiros adaptados, elevadores acessíveis e calçadas rebaixadas.</li>
+                <li><strong>No meio digital:</strong> Botões e áreas de clique grandes (fáceis de acertar), atalhos flexíveis e suporte a acionadores ou navegação por teclado.</li>
+            </ul>
+        </section>
+
+        <section class="card" aria-labelledby="sec-ilustracao">
+            <h2 id="sec-ilustracao">Ilustração Semântica e Acessível</h2>
+            <p>Representação vetorial dos símbolos de acessibilidade visual e de mobilidade física:</p>
+
+            <div class="imagem-container">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 350" role="img" aria-labelledby="svg-titulo svg-desc" class="img-fluid">
+                    <title id="svg-titulo">Símbolos de Acessibilidade Visual e Mobilidade</title>
+                    <desc id="svg-desc">Painel azul dividido em dois lados: à esquerda, um olho branco representando a deficiência visual; à direita, um símbolo universal de cadeirante representando a mobilidade reduzida.</desc>
+                    
+                    <!-- Fundo -->
+                    <rect width="800" height="350" rx="12" fill="#0b3c5d" />
+                    
+                    <!-- Linha divisória -->
+                    <line x1="400" y1="40" x2="400" y2="310" stroke="#3498db" stroke-width="4" stroke-dasharray="8 8" />
+
+                    <!-- Ícone Olho (Acessibilidade Visual) -->
+                    <g transform="translate(40, 20)">
+                        <path d="M 160 90 C 80 90 20 140 0 140 C 20 140 80 190 160 190 C 240 190 300 140 320 140 C 300 140 240 90 160 90 Z" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+                        <circle cx="160" cy="140" r="30" fill="#3498db" stroke="#ffffff" stroke-width="6"/>
+                        <circle cx="160" cy="140" r="12" fill="#ffffff"/>
+                        <text x="160" y="240" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Deficiência Visual</text>
+                    </g>
+
+                    <!-- Ícone Cadeirante (Mobilidade) -->
+                    <g transform="translate(440, 20)">
+                        <!-- Cabeça -->
+                        <circle cx="160" cy="70" r="22" fill="#ffffff" />
+                        <!-- Corpo / Braço -->
+                        <path d="M 160 100 L 160 160 L 210 160 L 230 130" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+                        <!-- Roda da Cadeira -->
+                        <circle cx="150" cy="180" r="40" fill="none" stroke="#ffffff" stroke-width="12" />
+                        <!-- Perna -->
+                        <path d="M 160 160 L 200 210 L 220 210" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+                        <text x="160" y="260" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">Mobilidade Reduzida</text>
+                    </g>
+                </svg>
+            </div>
+
+            <button type="button" class="btn" onclick="alert('Inclusão é garantir direitos e autonomia para todos!');">
+                Apoiar a Inclusão Universal
+            </button>
+        </section>
+
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 - Guia de Acessibilidade Universal. Promovendo a autonomia física e digital.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #000000;
+    line-height: 1.8;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 10px;
+    background: #000000;
+    color: #ffffff;
+    padding: 10px 15px;
+    z-index: 100;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+/* Foco de teclado bem visível (Acessibilidade) */
+:focus-visible {
+    outline: 4px solid #d9381e;
+    outline-offset: 4px;
+}
+
+header {
+    background-color: #0b0531;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+header h1 {
+    font-size: 2.3rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    flex: 1;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 2px solid #d0d7de;
+    border-left: 6px solid #0b3c5d;
+    border-radius: 6px;
+    padding: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.card h2 {
+    color: #0b3c5d;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 1.5rem;
+    margin-top: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+li {
+    margin-bottom: 0.6rem;
+}
+
+code {
+    background-color: #e9ecef;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+.imagem-container {
+    margin: 1.5rem 0;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Botão grande e fácil de clicar (Ótimo para quem usa acionadores/teclado) */
+.btn {
+    display: inline-block;
+    background-color: #0b3c5d;
+    color: #ffffff;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #135581;
+}
+
+footer {
+    background-color: #0b3c5d;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.2rem;
+    font-size: 1rem;
+    margin-top: auto;
+}
